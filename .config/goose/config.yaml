@@ -165,10 +165,6 @@ providers:
     enabled: true
     model: deepseek/deepseek-v4-flash
     configured: true
-  ollama:
-    enabled: true
-    model: gemma4:12b
-    configured: true
 active_provider: openrouter
 GOOSE_THINKING_EFFORT: low
 OPENROUTER_HOST: https://openrouter.ai
