@@ -18,9 +18,9 @@ return {
                     -- For Windows users, TERM may not be present in environment variables.
                     -- Consider using APPDATA instead.
                     api_key = 'TERM',
-                    name = 'Ollama',
-                    end_point = 'http://localhost:11434/v1/completions',
-                    model = "myaniu/qwen2.5-1m:7b",
+                    name = 'llama-swap',
+                    end_point = 'http://127.0.0.1:9292/v1/completions',
+                    model = "qwen2.5-coder:7b",
                     optional = {
                         max_tokens = 56,
                         top_p = 0.9,
